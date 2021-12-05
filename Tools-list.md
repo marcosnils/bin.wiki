@@ -1,5 +1,5 @@
 
-This is a list with useful bin tools which can be managed with `bin`.
+This is a list with useful bin tools which can be managed with `bin`. Please be aware that there many more tools which could be managed with `bin`
 
 ## Shell tools ##
 
