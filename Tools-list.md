@@ -23,6 +23,15 @@ This is a list with useful bin tools which can be managed with `bin`. Please be 
 | `bin install github.com/stedolan/jq` | | json query |
 | `bin install gitlab.com/lesql/lesql` | | ETLs in SQL|
 
+## Development tools ##
+
+| Install cmd | | description |
+| --- | --- | --- |
+| `bin install github.com/filosottile/mkcert` | | A simple zero-config tool to make locally trusted development certificates with any names you'd like. |
+
+
+
+
 ## Security ##
 
 | Install cmd | | description |
