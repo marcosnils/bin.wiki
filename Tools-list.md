@@ -6,7 +6,7 @@ This is a list with useful bin tools which can be managed with `bin`. Please be 
 | Install cmd | | description |
 | --- | --- | --- |
 | `bin install github.com/muesli/duf` | | modern `df` replacement |
-| `bin install github.com/ogham/exa` | Add `alias ls="exa -g" #-g shows groups when -l was added` to your shell aliases | modern `ls`replacement |
+| `bin install github.com/eza-community/eza` | Add `alias ls="eza -g" #-g shows groups when -l was added` to your shell aliases | modern `ls`replacement |
 | `bin install github.com/burntsushi/ripgrep` | | modern `grep` replacement |
 
 ## Backup ##
